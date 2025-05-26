@@ -16,7 +16,9 @@ https://aibolem.github.io/tbIicsap/index.html
 ___
 ___
 
-<a href="https://en.wikipedia.org/wiki/Apsidal_precession" target="_blank">шikipeძia</a><img src="https://github.com/aibolem/tbIicsap/blob/gh-pages/iruckpocket/Precession_and_seasons.svg" >
+way: https://en.wikipedia.org/wiki/Orbit_of_the_Moon
+
+<a href="https://en.wikipedia.org/wiki/Apsidal_precession" target="_blank">шikipeძia</a><img src="https://github.com/aibolem/tbIicsap/blob/gh-pages/iruckpocket/Precession_and_seasons.svg" >  
 
 თქვეჼი ბოჼა ჼორჩი
 
